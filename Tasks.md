@@ -1,6 +1,7 @@
 Welcome to the E-commerce wiki!
 Mini-tasks:
 fix discount on wishlist user page
+add animation for popUp
 
 Реалізація видалення елемента з userCart:
 - знову викристовуємо функцію екстрактор але тепер в полі quantity вказуємо 0.
